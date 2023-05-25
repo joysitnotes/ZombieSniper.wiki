@@ -53,8 +53,8 @@ The game must be based on an Object-Oriented approach using at least three class
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
 
 # Game Testing
-## Example Finished Game
-![Andrei's 3rd Game](https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/useCaseDiagram.png)
+## Zombie Sniper Game
+(https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/gamePlay.PNG)
 
 # Zombie Sniper
 * Joyson Cardoso
