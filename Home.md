@@ -80,11 +80,11 @@ In the gripping game of Zombie Sniper, the fate of humanity hangs in the balance
 | Pages | Information| 
 |-------|-----------------|
 | Main menu Page | | 
-|<img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/mainMenu.PNG" width="1550" height="450"/>|fig.1 displays the primary menu page. This page would show at the beginning of each game and would have two functional buttons: "Start" and "tutorial.".|
+|<img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/mainMenu.PNG" width="950" height="350"/>|fig.1 displays the primary menu page. This page would show at the beginning of each game and would have two functional buttons: "Start" and "tutorial.".|
 | Tutorial Page | | 
-|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Tutorial2.png" width="950" height="350"/>|fig.2 A button on the main menu page would need to be pressed at the start of each game to access the tutorial page for Cosmic Ranger. The basic rules of the game would be in it.|
+|<img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/Tutorial.PNG" width="950" height="350"/>|fig.2 A button on the main menu page would need to be pressed at the start of each game to access the tutorial page for Zombie Sniper. The basic rules of the game would be in it.|
 | Main world Page | | 
-|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Mainworld.png" width="950" height="350"/>|fig.3 The home page for the entire world the start button at the main menu would trigger the appearance of this page, which also contained two Counter displays. The antagonist and the hero sprites would initiate events that would cause the lives counter display and the score counter display to be activated (protagonist).|
+|<img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/gamePlay.PNG" width="950" height="350"/>|fig.3 The home page for the entire world the start button at the main menu would trigger the appearance of this page, which also contained two Counter displays. The antagonist and the hero sprites would initiate events that would cause the lives counter display and the score counter display to be activated (protagonist).|
 | Win Page | | 
 |<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Youwin.png" width="950" height="350"/>|fig.4 The "Restart button" and the "Exit button" are the two primary working buttons on the "Win page," which is displayed when the player has defeated all opponents and won the game.|
 | Lose Page | | 
