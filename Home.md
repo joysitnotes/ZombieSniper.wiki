@@ -106,7 +106,7 @@ In the gripping game of Zombie Sniper, the fate of humanity hangs in the balance
 | Test | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
 | Pressing "space"| "space" pressed | Player sprite shoots a bullet| Player sprite shot a bullet | ok |
-| Movint the mouse on screen to aim| Moving the mouse on screen changes which way the hero faces| Moving the mouse on screen changes which way the hero faces | ok |
+| Moving the mouse on screen to aim| Moving the mouse on screen changes which way the hero faces| Moving the mouse on screen changes which way the hero faces | ok |
 
     
 
