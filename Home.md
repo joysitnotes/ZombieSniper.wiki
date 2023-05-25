@@ -80,7 +80,7 @@ In the gripping game of Zombie Sniper, the fate of humanity hangs in the balance
 | Pages | Information| 
 |-------|-----------------|
 | Main menu Page | | 
-|<img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/gamePlay.PNG" width="950" height="350"/>|fig.1 displays the primary menu page. This page would show at the beginning of each game and would have two functional buttons: "Start" and "tutorial.".|
+|<img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/gamePlay.PNG" width="1200" height="350"/>|fig.1 displays the primary menu page. This page would show at the beginning of each game and would have two functional buttons: "Start" and "tutorial.".|
 | Tutorial Page | | 
 |<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Tutorial2.png" width="950" height="350"/>|fig.2 A button on the main menu page would need to be pressed at the start of each game to access the tutorial page for Cosmic Ranger. The basic rules of the game would be in it.|
 | Main world Page | | 
