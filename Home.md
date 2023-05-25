@@ -94,8 +94,8 @@ In the gripping game of Zombie Sniper, the fate of humanity hangs in the balance
 ## Gameplay Sprites 
 | Sprites| |Information| 
 |-------|-------|-----------------|
-| Enemy sprite | Enemy Bullet | | 
-| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/EnemySprite.png" width="300" height="150"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Enemy%20Bullet.png" width="250"/> |fig.1 Shows the enemy sprite the antagonist of this gameplay and enemy bullet which would be used to destroy the hero in battle.|
+| Enemy sprite |  | | 
+| <img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/Zombie01.png" width="300" height="150"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Enemy%20Bullet.png" width="250"/> |fig.1 Shows the enemy sprite the antagonist of this gameplay and enemy bullet which would be used to destroy the hero in battle.|
 | Hero sprite | Hero Bullet | | 
 | <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Hero%20Spaceship.png" width="300" height="150"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/HeroBullet.png" width="250" height="150"/> |fig.2 Shows the hero sprite the protagonist of this gameplay and hero bullet which would be used to destroy the enemies in battle.|
 | Play button | Pause button | | 
