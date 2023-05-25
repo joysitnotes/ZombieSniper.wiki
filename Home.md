@@ -95,11 +95,11 @@ In the gripping game of Zombie Sniper, the fate of humanity hangs in the balance
 | Sprites| |Information| 
 |-------|-------|-----------------|
 | Enemy sprite |  | | 
-| <img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/Zombie01.png" width="300" height="150"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Enemy%20Bullet.png" width="250"/> |fig.1 Shows the enemy sprite the antagonist of this gameplay and enemy bullet which would be used to destroy the hero in battle.|
+| <img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/Zombie01.png" width="300" height="150"/>| |fig.1 Shows the enemy sprite the antagonist of this gameplay which would be used to Killed the hero in battle.|
 | Hero sprite | Hero Bullet | | 
-| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Hero%20Spaceship.png" width="300" height="150"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/HeroBullet.png" width="250" height="150"/> |fig.2 Shows the hero sprite the protagonist of this gameplay and hero bullet which would be used to destroy the enemies in battle.|
+| <img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/hero.png" width="300" height="150"/>| <img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/Bullet.png" width="250" height="150"/> |fig.2 Shows the hero sprite the protagonist of this gameplay and hero bullet which would be used to destroy the enemies in battle.|
 | Play button | Pause button | | 
-| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/play.png" width="300" height="150"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/images/Pause.png" width="250" height="150"/> |fig.3 This sprite demonstrate the Background Music  play and pause Buttons.|
+| <img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/Play.png" width="300" height="150"/>| <img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/Pause.png" width="250" height="150"/> |fig.3 This sprite demonstrate the Background Music  play and pause Buttons.|
 
 ### Black Box Tests on Game Play
 
