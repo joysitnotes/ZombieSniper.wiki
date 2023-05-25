@@ -50,6 +50,7 @@ The game must be based on an Object-Oriented approach using at least three class
 
 ## Game Class Diagram 
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
+![ZS](https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/classDiagram.PNG)
 
 
 # Game Testing
