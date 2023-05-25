@@ -46,15 +46,15 @@ The game must be based on an Object-Oriented approach using at least three class
 ## Use Case Descriptions 
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 
-## Game Class Diagram 
-*Game Class and Controllers: This must be reverse engineered after coding is completed*
+## Use Case Diagram 
+![ZS](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 
 ## Game Class Diagram 
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
 
 # Game Testing
 ## Example Finished Game
-![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
+![Andrei's 3rd Game](https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/useCaseDiagram.png)
 
 # Zombie Sniper
 * Joyson Cardoso
