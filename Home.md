@@ -44,7 +44,9 @@ The game must be based on an Object-Oriented approach using at least three class
 ![ZS](https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/useCaseDiagram.png)
 
 ## Use Case Descriptions 
-*This must be created before coding starts and you tutor should mark it before you start coding in week 11*
+- In this game the user can use the spacebar to shoot at the zombies and use the mouse to aim.
+- When the player shoots a zombie thier score increases by 5 until it reaches 100 and wins.
+- If the zombie reaches the player, the player looses a life until it reaches 0 and then they loose.
 
 ## Game Class Diagram 
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
