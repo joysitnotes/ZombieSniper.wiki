@@ -45,11 +45,10 @@ The game must be based on an Object-Oriented approach using at least three class
 
 ## Use Case Descriptions 
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
-## Game Class Diagram 
-*Sprites Inheritance: This must be reverse engineered after coding is completed*
 
 ## Game Class Diagram 
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
+
 
 # Game Testing
 ## Zombie Sniper Game
