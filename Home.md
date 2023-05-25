@@ -94,8 +94,8 @@ In the gripping game of Zombie Sniper, the fate of humanity hangs in the balance
 ## Gameplay Sprites 
 | Sprites| |Information| 
 |-------|-------|-----------------|
-| Enemy sprite  |  | 
-| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/EnemySprite.png" width="300" height="150"/>||fig.1 Shows the enemy sprite the antagonist of this gameplay and enemy bullet which would be used to destroy the hero in battle.|
+| Enemy sprite | Enemy Bullet | | 
+| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/EnemySprite.png" width="300" height="150"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Enemy%20Bullet.png" width="250"/> |fig.1 Shows the enemy sprite the antagonist of this gameplay and enemy bullet which would be used to destroy the hero in battle.|
 | Hero sprite | Hero Bullet | | 
 | <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Hero%20Spaceship.png" width="300" height="150"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/HeroBullet.png" width="250" height="150"/> |fig.2 Shows the hero sprite the protagonist of this gameplay and hero bullet which would be used to destroy the enemies in battle.|
 | Play button | Pause button | | 
@@ -105,10 +105,8 @@ In the gripping game of Zombie Sniper, the fate of humanity hangs in the balance
 
 | Test | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Pressing "A"| "A" pressed | Player sprite moves to left| Player sprite moved to left | ok |
-| Pressing "D"| "D" pressed | Player sprite moves to right| Player sprite moved to right | ok |
-| Pressing "space"| "space" pressed | Player sprite shoots a blue bullet| Player sprite shot a blue bullet | ok |
-| Pressing a all-letter keys <br/> excluding "A" and "D"| Pressing all<br/> letter keys<br/> excluding "A" and "D" | No error or effect<br/> on game play |No error or effect<br/> on game play | ok |
+| Pressing "space"| "space" pressed | Player sprite shoots a bullet| Player sprite shot a bullet | ok |
+| Movint the mouse on screen to aim| Moving the mouse on screen changes which way the hero faces| Moving the mouse on screen changes which way the hero faces | ok |
 
     
 
@@ -126,8 +124,9 @@ In the gripping game of Zombie Sniper, the fate of humanity hangs in the balance
 | Test | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
 | When game starts counter loads with lives and collectable |When game starts counter loads with lives and collectable |When game starts lives counter loads by 10 and collectable counter loads by 0. |When game started the lives counter loaded as 10 and collectable counter loaded as 0.| ok |
-| When "Enemy shoots bullets" hero lives deducts |When "Enemy shoots bullets" hero lives deducts |When "Enemy shoots bullets" at hero lives deducts by 1. | When "Enemy shoot bullets" at hero lives deducted by 1. | ok |
-| When "Hero shoots bullets" enemy get destroyed |When "Hero shoots bullets" enemy get destroyed |When "Hero shoots bullets" at enemy the enemy gets destroyed and collectable counter should increase by 5 points. | When "Hero shoot bullets" at enemy they enemy got destroyed and collectable counter increased by 5 points. | ok |
+| When Zombie makes contact with Hero lives deducts | Zombie makes contact|When When Zombie makes contact, hero life goes down by 1 |When When Zombie makes contact, hero life goes down by 1 | ok |
+| When Hero shoots bullets zombie gets destroyed and hero score goes up by 5|Shoot Zombie | counter should increase by 5 points, Zombie Destroyed |counter should increase by 5 points, Zombie Destroyed | ok |
+
 
 ## Evaluation
 limitations or useful extensions that could be added to the application.
