@@ -64,11 +64,11 @@ The game must be based on an Object-Oriented approach using at least three class
 In the gripping game of Zombie Sniper, the fate of humanity hangs in the balance as relentless swarms of the undead descend upon mankind. It is a race against time to halt the spread of zombie virus, and the burden falls upon the shoulders of the fearless hero Marky Mark. Armed with skill and ultimate precision, their objective is clear: shoot down the oncoming group of zombies, achieving victory while skilfully evading their venomous jaws.
 
 ## User Requirements
-1. The player has two directions to choose from: left and right.
-1. The player loses a life if they are shot by an opponent.
-1. The Player's score rises if they shot an enemy, who is then destroyed.
-1. The player has a fixed number of lives, such as 20 to 50.
-1. The player wins if their score improves by between fifty and one hundred points.
+1. The player has 60 Degree directional movement.
+1. The player loses a life if the enemy makes contact.
+1. The Player's score rises if they shoot an enemy, who is then destroyed.
+1. The player has a fixed number of 10 lives.
+1. The player wins if the score is increases by one hundred points.
 1. A feature of the Background music that the user can manually turn on by "Play Button" and off by "Pause Button" 
 
 ## Proposed Development
