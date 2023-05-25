@@ -95,7 +95,7 @@ In the gripping game of Zombie Sniper, the fate of humanity hangs in the balance
 | Sprites| |Information| 
 |-------|-------|-----------------|
 | Enemy sprite |  | | 
-| <img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/Zombie01.png" width="300" height="150"/>| |fig.1 Shows the enemy sprite the antagonist of this gameplay which would be used to Killed the hero in battle.|
+| <img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/Zombie01.png" width="300" height="150"/>| |fig.1 Shows the enemy sprite the antagonist of this gameplay which would be used to Kill the hero in battle.|
 | Hero sprite | Hero Bullet | | 
 | <img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/hero.png" width="300" height="150"/>| <img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/Bullet.png" width="250" height="150"/> |fig.2 Shows the hero sprite the protagonist of this gameplay and hero bullet which would be used to destroy the enemies in battle.|
 | Play button | Pause button | | 
