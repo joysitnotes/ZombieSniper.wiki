@@ -86,9 +86,9 @@ In the gripping game of Zombie Sniper, the fate of humanity hangs in the balance
 | Main world Page | | 
 |<img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/gamePlay.PNG" width="950" height="350"/>|fig.3 The home page for the entire world the start button at the main menu would trigger the appearance of this page, which also contained two Counter displays. The antagonist and the hero sprites would initiate events that would cause the lives counter display and the score counter display to be activated (protagonist).|
 | Win Page | | 
-|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Youwin.png" width="950" height="350"/>|fig.4 The "Restart button" and the "Exit button" are the two primary working buttons on the "Win page," which is displayed when the player has defeated all opponents and won the game.|
+|<img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/winWorld.PNG" width="950" height="350"/>|fig.4 The "Restart button" and the "Exit button" are the two primary working buttons on the "Win page," which is displayed when the player has defeated all opponents and won the game.|
 | Lose Page | | 
-|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Youlost.png" width="950" height="350"/>|fig.5 This page displays the "Lose" page, which is displayed after a player dies at the hands of an enemy and results in the player losing the game. This page also has the "Restart" and "Exit" buttons.|
+|<img src="https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/looseWorld.PNG" width="950" height="350"/>|fig.5 This page displays the "Lose" page, which is displayed after a player dies at the hands of an enemy and results in the player losing the game. This page also has the "Restart" and "Exit" buttons.|
 <br/>
 
 ## Gameplay Sprites 
