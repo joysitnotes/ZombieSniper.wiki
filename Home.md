@@ -61,6 +61,30 @@ The game must be based on an Object-Oriented approach using at least three class
 *A live demonstration or video of winning the game*
 *A live demonstration or video example of loosing the game*
 
+## Gameplay Pages 
+| Pages | Information| 
+|-------|-----------------|
+| Main menu Page | | 
+|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Main_MenuV2.png" width="950" height="350"/>|fig.1 displays the primary menu page. This page would show at the beginning of each game and would have two functional buttons: "Start" and "tutorial.".|
+| Tutorial Page | | 
+|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Tutorial2.png" width="950" height="350"/>|fig.2 A button on the main menu page would need to be pressed at the start of each game to access the tutorial page for Cosmic Ranger. The basic rules of the game would be in it.|
+| Main world Page | | 
+|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Mainworld.png" width="950" height="350"/>|fig.3 The home page for the entire world the start button at the main menu would trigger the appearance of this page, which also contained two Counter displays. The antagonist and the hero sprites would initiate events that would cause the lives counter display and the score counter display to be activated (protagonist).|
+| Win Page | | 
+|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Youwin.png" width="950" height="350"/>|fig.4 The "Restart button" and the "Exit button" are the two primary working buttons on the "Win page," which is displayed when the player has defeated all opponents and won the game.|
+| Lose Page | | 
+|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Youlost.png" width="950" height="350"/>|fig.5 This page displays the "Lose" page, which is displayed after a player dies at the hands of an enemy and results in the player losing the game. This page also has the "Restart" and "Exit" buttons.|
+<br/>
+
+## Gameplay Sprites 
+| Sprites| |Information| 
+|-------|-------|-----------------|
+| Enemy sprite | Enemy Bullet | | 
+| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/EnemySprite.png" width="300" height="150"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Enemy%20Bullet.png" width="250"/> |fig.1 Shows the enemy sprite the antagonist of this gameplay and enemy bullet which would be used to destroy the hero in battle.|
+| Hero sprite | Hero Bullet | | 
+| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Hero%20Spaceship.png" width="300" height="150"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/HeroBullet.png" width="250" height="150"/> |fig.2 Shows the hero sprite the protagonist of this gameplay and hero bullet which would be used to destroy the enemies in battle.|
+| Play button | Pause button | | 
+| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/play.png" width="300" height="150"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/images/Pause.png" width="250" height="150"/> |fig.3 This sprite demonstrate the Background Music  play and pause Buttons.|
 # Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
