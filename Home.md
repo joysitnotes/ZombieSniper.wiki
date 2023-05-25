@@ -41,13 +41,12 @@ The game must be based on an Object-Oriented approach using at least three class
 
 # Game Analysis & Design
 ## Game Use Case Diagram 
-*This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
+![ZS](https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/useCaseDiagram.png)
 
 ## Use Case Descriptions 
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
-
-## Use Case Diagram 
-![ZS](https://github.com/JoysgitHub/ZombieSniper/blob/main/ZombieSniper/Wiki_Images/useCaseDiagram.png)
+## Game Class Diagram 
+*Sprites Inheritance: This must be reverse engineered after coding is completed*
 
 ## Game Class Diagram 
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
